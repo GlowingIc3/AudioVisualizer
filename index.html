@@ -3,11 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <title>Ice's Audio Visualizer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="main.css">
 </head>
 <body>
-    <input type="file" id="file" accept="audio/*">
-    <audio id="audio" controls></audio>
-    <canvas id="canvas" width="800" height="300"></canvas>
+    <h1>Ice's Audio Visualizer</h1>
+    <p>made by glowingic3 while trying to learn html, css, and javascript lol.</p>
+
+    <canvas id="canvas" width="700" height="200"></canvas>
+
+    <div class="controls">
+        <audio id="audio" controls></audio>
+        <input type="file" id="file" accept="audio/*">
+    </div>
+
+    <footer>well it was fun i guess.</footer>
 
     <script>
         const file = document.getElementById("file"); //file upload

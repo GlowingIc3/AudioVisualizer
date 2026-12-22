@@ -1,0 +1,34 @@
+body {
+    background-color: #03142b;
+    color: #ffffff;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-family: "Comic-neue", cursive;
+
+}
+
+#canvas {
+    display: block;
+    margin: 5px, 0;
+    max-width: 100%;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    margin: 10px, 0;
+    align-items: center;
+    gap: 18px;
+}
+
+footer {
+    margin-top: 32px, 0;
+}
+
+h1 {
+    font-size: 35px;
+    margin-bottom: 0;
+}
